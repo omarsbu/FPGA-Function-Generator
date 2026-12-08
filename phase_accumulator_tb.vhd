@@ -4,7 +4,6 @@
 -- File : phase_accumulator_tb.vhd
 -- Entity Name : testbench
 -- Architecture : tb
--- Author : Omar Mohamed
 --
 --------------------------------------------------------------------------
 --
