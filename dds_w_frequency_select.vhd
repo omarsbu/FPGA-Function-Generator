@@ -4,7 +4,6 @@
 -- File : dds_w_frequency_select.vhd
 -- Entity Name : dds_w_frequency_select
 -- Architecture : structural 
--- Author : Omar Mohamed
 --
 --------------------------------------------------------------------------
 --
