@@ -4,7 +4,6 @@
 -- File : sine_table.vhd
 -- Entity Name : sine_table
 -- Architecture : behavioral
--- Author : Omar Mohamed
 --
 --------------------------------------------------------------------------
 --
