@@ -4,7 +4,6 @@
 -- File : quad_address_counter.vhd
 -- Entity Name : quad_address_counter
 -- Architecture : behavioral
--- Author : Omar Mohamed
 --
 --------------------------------------------------------------------------
 --
