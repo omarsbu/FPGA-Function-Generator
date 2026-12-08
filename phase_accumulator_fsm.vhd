@@ -5,7 +5,6 @@
 -- File : phase_accumulator_fsm.vhd
 -- Entity Name : phase_accumulator_fsm
 -- Architecture : moore_fsm
--- Author : Omar Mohamed
 --
 ---------------------------------------------------------------------------
 ----
