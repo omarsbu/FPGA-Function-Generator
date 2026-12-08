@@ -4,7 +4,6 @@
 -- File : phase_accumulator_fsm_tb.vhd
 -- Entity Name : phase_accumulator_fsm_tb
 -- Architecture : tb
--- Author : Omar Mohamed
 --
 --------------------------------------------------------------------------
 --
