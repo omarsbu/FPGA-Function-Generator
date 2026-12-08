@@ -5,7 +5,7 @@
 -- File : adder_subtracter.vhd
 -- Entity Name : adder_subtracter
 -- Architecture : behavioral
--- Author : Omar Mohamed
+--
 --
 ---------------------------------------------------------------------------
 ----
