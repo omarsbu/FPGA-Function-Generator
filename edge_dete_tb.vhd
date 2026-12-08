@@ -4,7 +4,6 @@
 -- File : edge_det_tb.vhd
 -- Entity Name : testbench
 -- Architecture : tb
--- Author : Omar Mohamed
 --
 --------------------------------------------------------------------------
 --
