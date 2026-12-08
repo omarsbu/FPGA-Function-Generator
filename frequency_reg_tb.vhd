@@ -4,7 +4,6 @@
 -- File : frequency_reg_tb.vhd
 -- Entity Name : frequency_reg_tb
 -- Architecture : tb_architecture
--- Author : Omar Mohamed
 --
 --------------------------------------------------------------------------
 --
