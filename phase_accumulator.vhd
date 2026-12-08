@@ -5,7 +5,6 @@
 -- File : phase_accumulator.vhd
 -- Entity Name : phase_accumulator
 -- Architecture : behavioral
--- Author : Omar Mohamed
 --
 ---------------------------------------------------------------------------
 ----
