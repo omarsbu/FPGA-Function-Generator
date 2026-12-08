@@ -5,7 +5,6 @@
 -- File : simple_dds.vhd
 -- Entity Name : simple_dds
 -- Architecture : structural
--- Author : Omar Mohamed
 --
 ---------------------------------------------------------------------------
 ----
